@@ -1,0 +1,12 @@
+# ORCA calculation outputs
+*.out
+*.gbw
+*.tmp
+*.hess
+*.engrad
+*.trj
+*.densities
+
+# Python temporary files
+__pycache__/
+.ipynb_checkpoints/
