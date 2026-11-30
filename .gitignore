@@ -1,11 +1,15 @@
 # ORCA calculation outputs
-*.out
 *.gbw
 *.tmp
 *.hess
 *.engrad
 *.trj
 *.densities
+*.densitiesinfo
+*.cis
+*.opt
+*.cube
+*_trj.xyz
 
 # Python temporary files
 __pycache__/

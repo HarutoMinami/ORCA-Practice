@@ -1,0 +1,7 @@
+! UKS B3LYP def2-SVP TightSCF SP
+
+%pal
+  nprocs 4
+end
+
+* xyzfile 0 3 q_p1_25.xyz

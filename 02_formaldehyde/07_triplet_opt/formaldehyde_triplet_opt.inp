@@ -1,0 +1,9 @@
+
+! UKS B3LYP def2-SVP TightSCF Opt
+
+%pal
+  nprocs 4
+end
+
+* xyzfile 0 3 formaldehyde_opt.xyz
+
