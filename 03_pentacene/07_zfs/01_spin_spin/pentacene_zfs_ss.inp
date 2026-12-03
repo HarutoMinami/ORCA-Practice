@@ -1,0 +1,14 @@
+! UKS B3LYP D3BJ def-SVP TightSCF UNO
+
+%pal
+ nprocs 4
+end
+
+%maxcore 2000
+
+%eprnmr
+ Dtensor SS
+ DSS UNO
+end
+
+* xyzfile 0 3 pentacene_t1_opt.xyz
